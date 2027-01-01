@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "lavafish",
+  "version": "2.1.0",
+  "name": "Lava Auto Fishing",
+  "environment": "client",
+  "mixins": ["lavafish.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21" }
+}
